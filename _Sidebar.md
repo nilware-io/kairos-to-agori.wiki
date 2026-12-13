@@ -1,0 +1,6 @@
+- [[Home]]
+- [[Το αγόρι|Το-αγόρι]]
+- [[ΚΑΙΡΟΣ Ο5δ πρωτότυπο|ΚΑΙΡΟΣ-Ο5δ-πρωτότυπο]]
+- [[ΚΑΙΡΟΣ Ο5δ (καταγραφή)|ΚΑΙΡΟΣ-Ο5δ]]
+- [Κώδικας / code](https://github.com/nilware-io/kairos-to-agori)
+- [Ζωντανά / live](https://ornio.nilware.io/kairos/)
